@@ -1,0 +1,2725 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BCEP00BKG0",
+        "nome": "Assisted-GNSS",
+        "formato": "RTCM 3.3",
+        "mensagens": "1019,1020,1042,1043,1044,1045,1046",
+        "constelacoes": "GPS+GLO+GAL+BDS+QZS+SBAS",
+        "rede": "IGS",
+        "pais": "DEU",
+        "receptor": "BNC"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.66,
+          50.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BRAZ1",
+        "nome": "Brasilia",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.88,
+          -15.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CEEU1",
+        "nome": "Eusebio",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.43,
+          -3.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CEFE1",
+        "nome": "Vitoria(CEFET)",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.32,
+          -20.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CUIB1",
+        "nome": "Cuiaba",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.07,
+          -15.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "GOGY1",
+        "nome": "Goiania",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.25,
+          -16.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGLA1",
+        "nome": "Lavras",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.97,
+          -21.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MTGA1",
+        "nome": "Barra do Garcas - UFMT",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.31,
+          -15.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PBJP1",
+        "nome": "Joao Pessoa",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.87,
+          -7.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POAL1",
+        "nome": "Porto Alegre",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.12,
+          -30.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POLI1",
+        "nome": "Sao Paulo",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.73,
+          -23.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POVE1",
+        "nome": "Porto Velho",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9,
+          -8.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PPTE1",
+        "nome": "Presidente Prudente",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.41,
+          -22.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PRGU1",
+        "nome": "Guarapuava",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.49,
+          -25.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RJCG1",
+        "nome": "Campos dos Goytacazes",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.33,
+          -21.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RJNI1",
+        "nome": "Niteroi UFF",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.13,
+          -22.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCCH1",
+        "nome": "Chapeco",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.6,
+          -27.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCCR1",
+        "nome": "Criciuma",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.33,
+          -28.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCIM1",
+        "nome": "Imbituba - Porto",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.66,
+          -28.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPC11",
+        "nome": "Campinas - UNICAMP",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.06,
+          -22.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPJA1",
+        "nome": "Jaboticabal",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.29,
+          -21.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "UFPR1",
+        "nome": "Curitiba",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.23,
+          -25.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RNNA1",
+        "nome": "Natal",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.21,
+          -5.84
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "VICO1",
+        "nome": "Vicosa",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(1),1019(15),1020(15),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.87,
+          -20.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ALMC0",
+        "nome": "Maceio - UFAL",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.83,
+          -9.47
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "AMCR0",
+        "nome": "Coari - IBGE",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.14,
+          -4.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "AMPT0",
+        "nome": "Parintins - UFAM",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.75,
+          -2.65
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "AMUA0",
+        "nome": "Manaus - UEA",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.02,
+          -3.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "APMA0",
+        "nome": "Macapa - DTCEA",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.1,
+          0.05
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "APS10",
+        "nome": "Santana - Docas",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.17,
+          -0.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BABJ0",
+        "nome": "Bom Jesus da Lapa - IF Baiano",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.55,
+          -13.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BABR0",
+        "nome": "Barreiras",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.99,
+          -12.15
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BAIC0",
+        "nome": "Irece - IFBA",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.87,
+          -11.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BAIL0",
+        "nome": "Ilheus",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -39.17,
+          -14.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BAIT0",
+        "nome": "Itaberaba",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.29,
+          -12.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BAPA0",
+        "nome": "Paulo Afonso",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.22,
+          -9.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BATF0",
+        "nome": "Teixeira de Freitas",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -39.74,
+          -17.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BEPA0",
+        "nome": "Belem - INPE",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.44,
+          -1.46
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BOAV0",
+        "nome": "Boa Vista",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.7,
+          2.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "BRAZ0",
+        "nome": "Brasilia",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.88,
+          -15.95
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CEEU0",
+        "nome": "Eusebio",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.43,
+          -3.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CEFE0",
+        "nome": "Vitoria(CEFET)",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.32,
+          -20.31
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CESB0",
+        "nome": "Sobral",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.34,
+          -3.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CORU0",
+        "nome": "Corumba - UFMS",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.63,
+          -19.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CRAT0",
+        "nome": "Crato",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -39.42,
+          -7.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "CUIB0",
+        "nome": "Cuiaba",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -56.07,
+          -15.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "EACH0",
+        "nome": "Sao Paulo - USP Leste",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.5,
+          -23.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "EESC0",
+        "nome": "Sao Carlos",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.9,
+          -22.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ESNV0",
+        "nome": "Nova Venecia",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -40.38,
+          -18.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "GOGY0",
+        "nome": "Goiania",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.25,
+          -16.66
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "GOJA0",
+        "nome": "Jatai",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.73,
+          -17.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "GOUR0",
+        "nome": "Uruacu",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.14,
+          -14.51
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "GUAI0",
+        "nome": "Guaira - ITAIPU",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.26,
+          -24.08
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "IFSC0",
+        "nome": "Florianopolis - IFSC",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.54,
+          -27.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ILHA0",
+        "nome": "Ilha Solteira",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.34,
+          -20.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "IMPZ0",
+        "nome": "Imperatriz",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.5,
+          -5.49
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ITAI0",
+        "nome": "Foz do Iguacu - ITAIPU",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.59,
+          -25.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MABA0",
+        "nome": "Maraba",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.12,
+          -5.36
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MABB0",
+        "nome": "Bacabal",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.82,
+          -4.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGBH0",
+        "nome": "Belo Horizonte",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.92,
+          -19.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGGV0",
+        "nome": "Governador Valadares",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.98,
+          -18.83
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGIN0",
+        "nome": "Inconfidentes",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.33,
+          -22.32
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGJA0",
+        "nome": "Januaria",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.37,
+          -15.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGJF0",
+        "nome": "Juiz de Fora",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.37,
+          -21.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGJP0",
+        "nome": "Belo Horizonte - FJP",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.97,
+          -19.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGLA0",
+        "nome": "Lavras",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.97,
+          -21.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGMC0",
+        "nome": "Montes Claros",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.86,
+          -16.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGMT0",
+        "nome": "Monte Carmelo",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.52,
+          -18.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGRP0",
+        "nome": "Rio Paranaiba",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.13,
+          -19.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGT10",
+        "nome": "Teofilo Otoni",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.5,
+          -17.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MGUB0",
+        "nome": "Uberlandia",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.26,
+          -18.92
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MSDR0",
+        "nome": "Dourados",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.93,
+          -22.19
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MSGR0",
+        "nome": "Campo Grande/Embrapa",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.72,
+          -20.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MTCA0",
+        "nome": "Caceres",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -57.69,
+          -16.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MTGA0",
+        "nome": "Barra do Garcas - UFMT",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.31,
+          -15.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "MTSR0",
+        "nome": "Sorriso",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.73,
+          -12.55
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "NAUS0",
+        "nome": "Manaus",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.06,
+          -3.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "NEIA0",
+        "nome": "Cananeia",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.92,
+          -25.02
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ONRJ0",
+        "nome": "Rio de Janeiro(ON)",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.22,
+          -22.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PASM0",
+        "nome": "Santarem - INCRA",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.73,
+          -2.43
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PBCG0",
+        "nome": "Campina Grande",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.91,
+          -7.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PBJP0",
+        "nome": "Joao Pessoa",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.87,
+          -7.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PBPT0",
+        "nome": "Patos",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.29,
+          -7.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PEAF0",
+        "nome": "Afogados da Ingazeira",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.63,
+          -7.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PECA0",
+        "nome": "Caruaru - UFPE",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1045(15),1077(1),1087(1),1097(1),1107(1)",
+        "constelacoes": "GPS+GLO+GAL+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.98,
+          -8.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PERC0",
+        "nome": "Recife - IFPE",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -34.95,
+          -8.06
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POAL0",
+        "nome": "Porto Alegre",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.12,
+          -30.07
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POLI0",
+        "nome": "Sao Paulo",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1045(15),1077(1),1087(1),1097(1),1107(1)",
+        "constelacoes": "GPS+GLO+GAL+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -46.73,
+          -23.56
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "POVE0",
+        "nome": "Porto Velho",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -63.9,
+          -8.71
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PPTE0",
+        "nome": "Presidente Prudente",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1045(15),1077(1),1087(1),1097(1),1107(1)",
+        "constelacoes": "GPS+GLO+GAL+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.41,
+          -22.12
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PRCL0",
+        "nome": "Cascavel - Unioeste",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.45,
+          -24.99
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PRGU0",
+        "nome": "Guarapuava",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.49,
+          -25.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PRMA0",
+        "nome": "Maringa",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.94,
+          -23.41
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "PRUR0",
+        "nome": "Umuarama",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.32,
+          -23.81
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RJCG0",
+        "nome": "Campos dos Goytacazes",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -41.33,
+          -21.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RJFB0",
+        "nome": "Nova Friburgo",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.54,
+          -22.29
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RJNI0",
+        "nome": "Niteroi UFF",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -43.13,
+          -22.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RNNA0",
+        "nome": "Natal",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -35.21,
+          -5.84
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RNPF0",
+        "nome": "Pau dos Ferros",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.21,
+          -6.13
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ROCO0",
+        "nome": "Colorado do Oeste - IFRO",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -60.49,
+          -13.11
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ROGU0",
+        "nome": "Guajara-Mirim - IFRO",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -65.32,
+          -10.76
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ROJI0",
+        "nome": "Ji-Parana",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -61.96,
+          -10.86
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "ROSA0",
+        "nome": "Rosana",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.95,
+          -22.52
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RSAL0",
+        "nome": "Alegrete",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -55.77,
+          -29.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RSCL0",
+        "nome": "Cerro Largo",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.75,
+          -28.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RSPF0",
+        "nome": "Passo Fundo",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.39,
+          -28.23
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "RSSL0",
+        "nome": "Sao Leopoldo",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.15,
+          -29.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SAGA0",
+        "nome": "Sao Gabriel da Cachoeira",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -67.06,
+          -0.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SALU0",
+        "nome": "Sao Luis",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -44.21,
+          -2.59
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SAVO0",
+        "nome": "Salvador(INCRA)",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.43,
+          -12.94
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCAQ0",
+        "nome": "Araquari",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.74,
+          -26.39
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCCA0",
+        "nome": "Cacador",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -51.04,
+          -26.78
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCCH0",
+        "nome": "Chapeco",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -52.6,
+          -27.14
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCCR0",
+        "nome": "Criciuma",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.33,
+          -28.68
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCFL0",
+        "nome": "Florianopolis",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.52,
+          -27.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCIM0",
+        "nome": "Imbituba - Porto",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.66,
+          -28.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SCLA0",
+        "nome": "Lages",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.3,
+          -27.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SEAJ0",
+        "nome": "Aracaju",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -37.1,
+          -10.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SJRP0",
+        "nome": "Sao Jose do Rio Preto",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1045(15),1077(1),1087(1),1097(1),1107(1)",
+        "constelacoes": "GPS+GLO+GAL+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.36,
+          -20.79
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SJSP0",
+        "nome": "Sao Jose dos Campos",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.86,
+          -23.21
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SMAR0",
+        "nome": "Santa Maria",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -53.72,
+          -29.72
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPBO0",
+        "nome": "Botucatu",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.43,
+          -22.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPC10",
+        "nome": "Campinas - UNICAMP",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.06,
+          -22.82
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPFE0",
+        "nome": "Fernandopolis",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.23,
+          -20.26
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPJA0",
+        "nome": "Jaboticabal",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1045(15),1077(1),1087(1),1097(1),1107(1)",
+        "constelacoes": "GPS+GLO+GAL+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.29,
+          -21.24
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPLI0",
+        "nome": "Lins",
+        "formato": "RTCM 3.3",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "SEPT POLARX5S"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.73,
+          -21.67
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPOR0",
+        "nome": "Ourinhos - UNESP",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR8"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.84,
+          -23.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPS10",
+        "nome": "Sorocaba - UNESP",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -47.42,
+          -23.48
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SPTU0",
+        "nome": "Tupa",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -50.49,
+          -21.93
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "SSA10",
+        "nome": "Salvador(Maregrafo)",
+        "formato": "RTCM 3.0",
+        "mensagens": "1004(1),1006(1),1008(10),1012(1),1013(10),1019(10),1020(10),1033(10)",
+        "constelacoes": "GPS+GLO",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR5"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -38.52,
+          -12.98
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "STHA0",
+        "nome": "Sta Helena - Agnaldo Fernandes",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -54.34,
+          -24.85
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "TOGU0",
+        "nome": "Gurupi",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "LEICA GR50"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.05,
+          -11.75
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "TOPL0",
+        "nome": "Palmas",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -48.33,
+          -10.17
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "UBA10",
+        "nome": "Ubatuba(Maregrafo)",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE ALLOY"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -45.12,
+          -23.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "UFPR0",
+        "nome": "Curitiba",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -49.23,
+          -25.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "mountpoint": "VICO0",
+        "nome": "Vicosa",
+        "formato": "RTCM 3.2",
+        "mensagens": "1006(1),1008(10),1019(15),1020(15),1033(10),1042(10),1045(10),1077(1),1087(1),1097(1),1107(1),1127(1)",
+        "constelacoes": "GPS+GLO+GAL+BDS+SBAS",
+        "rede": "RBMC-IP",
+        "pais": "BRA",
+        "receptor": "TRIMBLE NETR9"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -42.87,
+          -20.76
+        ]
+      }
+    }
+  ]
+}

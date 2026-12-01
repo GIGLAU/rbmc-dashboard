@@ -1,0 +1,45 @@
+name: Atualizar RBMC
+
+on:
+
+  workflow_dispatch:
+
+  schedule:
+
+    - cron: "0 */6 * * *"
+
+jobs:
+
+  atualizar:
+
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: write
+
+    steps:
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Executar script
+        run: |
+
+          python scripts/gerar_geojson.py
+
+      - name: Commit
+        run: |
+
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+
+          git add data/estacoes.geojson
+
+          git commit -m "Atualização automática RBMC" || exit 0
+
+          git push
